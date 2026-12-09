@@ -50,3 +50,9 @@ A single integer, $n$ (the argument to pass to *factorial*).
 ## Java — 2026-12-09T04:00:16.297Z
 
 Approach : Recursion
+
+<!-- codeorbit-submission-28 -->
+
+## Java — 2026-12-09T03:58:58.592Z
+
+Approach : Recursion
