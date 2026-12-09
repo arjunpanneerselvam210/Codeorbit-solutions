@@ -1,0 +1,9 @@
+# [Practice Coding Problem](https://www.codechef.com/START268D/problems/MUSEUMTICKET)
+
+## Not available
+
+---
+
+Problem statement unavailable. Follow the problem link above.
+
+<!-- codeorbit-submission-39 -->
