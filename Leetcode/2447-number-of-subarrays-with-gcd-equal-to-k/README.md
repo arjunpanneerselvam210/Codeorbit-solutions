@@ -42,3 +42,11 @@
 ## Java — 2026-12-28T17:31:00Z
 
 Approach : Segment Tree
+
+<!-- codeorbit-submission-140 -->
+
+## Java — 2026-12-28T17:48:00Z
+
+Running GCD 
+Time complexity : O(N x N)
+Space Complexity : O(1)
