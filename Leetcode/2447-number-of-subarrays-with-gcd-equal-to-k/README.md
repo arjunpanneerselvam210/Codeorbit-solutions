@@ -50,3 +50,9 @@ Approach : Segment Tree
 Running GCD 
 Time complexity : O(N x N)
 Space Complexity : O(1)
+
+<!-- codeorbit-submission-143 -->
+
+## Java — 2026-12-29T01:17:00Z
+
+DP using HashMap
